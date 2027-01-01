@@ -282,3 +282,10 @@ Changes from the plan, and lessons:
 
 Still open: the upstream xdpw PR (both patches) after they have soaked. The first-frame delay is
 resolved, and the preview chooser lives in the dotfiles (`docs/design/2026-10-04-xdpw-preview-picker.md`).
+
+## vesktop-ktn retired (2027-01-01)
+
+Upstream Vesktop 1.7.0 shipped the `vesktop.sock` IPC socket (PR #1238), which was the fork's
+`retire_when` condition. `vesktop-ktn` is out of `external.txt`, `Kautiontape/vesktop` is archived,
+and the AUR `vesktop-bin` replaces it. The stock socket commands differ: `run-shortcut pushToTalk:down`
+and `run-shortcut pushToTalk:up`. `xdg-desktop-portal-wlr-ktn` is unaffected.

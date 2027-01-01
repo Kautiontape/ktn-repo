@@ -68,7 +68,7 @@ Every package should carry a `ktn.md` descriptor (next to its PKGBUILD here, or 
 
 ## Fork packages
 
-A Kautiontape fork of someone else's project (vesktop, xdg-desktop-portal-wlr) follows one
+A Kautiontape fork of someone else's project (xdg-desktop-portal-wlr) follows one
 contract, written up in `docs/design/2026-10-03-ktn-fork-packages.md`:
 
 - `ktn` is the deploy branch: an upstream release tag (or a pinned upstream commit) plus a

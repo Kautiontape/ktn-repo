@@ -7,4 +7,3 @@
 # the forks build theirs with .github/workflows/build-package.yml.
 Kautiontape/trilium ktn-repo
 Kautiontape/xdg-desktop-portal-wlr ktn-repo
-Kautiontape/vesktop ktn-repo
